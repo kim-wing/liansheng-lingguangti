@@ -1,14 +1,16 @@
 # 莲生灵光体 · Liansheng Lingguangti
 
-由莲生设计的手写风格开源字体。当前版本 **2.2.11**，支持 **400–650 可变字重**，可免费用于个人及商业项目。
+由莲生设计的手写风格开源字体。当前版本 **2.2.14**，支持 **400–650 可变字重**，可免费用于个人及商业项目。
 
 ## 安装
 
-下载 `fonts/LianshengLingguangti-2.2.11-Variable.ttf`，双击安装到 macOS 字体册或 Windows 字体设置。支持可变字体的应用可调节字重。
+[字体官网](https://font.kimwing.cn/)
+
+下载 [2.2.14 安装包](https://github.com/kim-wing/liansheng-lingguangti/releases/tag/v2.2.14)，解压后双击 TTF 安装到 macOS 字体册或 Windows 字体设置。支持可变字体的应用可调节字重。
 
 ## 源文件与构建
 
-本仓库提供可编辑的 TrueType 轮廓母版、完整的当前版本构建脚本与依赖锁定版本。母版位于 `dist/lingguang-2.2.9/`，可使用 FontForge 等字体编辑器修改；它是 2.2.11 的构建输入，提供本版本所需的轮廓数据。
+2.2.14 以已整合的 2.2.13 中日韩字体为底，合入 `dist/2.2.14-glyph-revisions.ttf` 中的 33 个修订字形。上游授权见 `vendor/`。
 
 使用 Python 3.10 或更新版本：
 
@@ -16,14 +18,14 @@
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python build-lingguang-2.2.11.py
+python build-lingguang-2.2.14.py
 ```
 
-结果输出到 `dist/lingguang-2.2.11/`。构建会生成可变字体和含安装说明、授权文件的压缩包。字体时间戳和压缩包时间可能变化，不承诺逐字节相同。
+可变字体输出到 `fonts/`，安装包输出到 `dist/lingguang-2.2.14/`。压缩包含安装说明及授权文件。
 
 ## 正式发布
 
-版本 2.2.11，支持中文、英文、数字及常用符号，提供 400–650 可变字重。构建验证见 `BUILD-VERIFICATION.md`。
+版本 2.2.14，在同一个 TTF 中支持简体、繁体、日文及现代韩文，提供 400–650 可变字重。本次统一「爬、裹」的笔宽和起收笔，重修「居」的口部，并调整「屡、屢」等尸字头的留白与碎折。构建验证见 `BUILD-VERIFICATION.md`。
 
 ## 版权与授权
 
@@ -33,7 +35,7 @@ python build-lingguang-2.2.11.py
 
 ## English
 
-A free handwritten-style variable font by Liansheng, version 2.2.11, weight range 400–650. Install the TTF in `fonts/`. The editable TrueType outline master in `dist/lingguang-2.2.9/` is the input to the current build; this repository does not reconstruct every glyph from the earliest sketches. Run the commands above with Python 3.10+. Outputs are placed in `dist/lingguang-2.2.11/`.
+A free handwritten-style variable font by Liansheng, version 2.2.14, weight range 400–650. Install the TTF in `fonts/` for Simplified and Traditional Chinese, Japanese and modern Korean. The packaging build applies the 33 revised outlines to the integrated CJK TrueType master. The archive is generated in `dist/lingguang-2.2.14/`.
 
 The font derives from Make Me a Hanzi graphics and upstream Arphic fonts. The font and covered derivative materials are distributed under the accompanying Arphic Public License, including its conditions for modification and redistribution. Copyright © 2026 莲生 (Liansheng) for original contributions; upstream notices remain intact. The separate license displayed on the local website does not replace these terms.
 
